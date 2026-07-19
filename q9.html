@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="inp">
+    <ul id="ul">
+        <li>Apple</li>
+        <li>Samsung</li>
+    </ul>
+    <button id = "b1">Add Product
+        Name</button>
+
+    <script>
+        const b1 = document.getElementById("b1")
+
+        b1.addEventListener("click",function(){
+            const inp = document.getElementById("inp").value
+            const ul = document.getElementById("ul")
+            const li = document.createElement("li")
+
+            li.textContent=inp
+            ul.append(li)
+
+            localStorage.setItem("data",inp)
+        })
+
+    </script>
+</body>
+</html>
